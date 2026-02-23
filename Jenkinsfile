@@ -7,7 +7,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/ankushap/ankushamaven.git'
+                git branch: 'main', url: 'https://github.com/ankushap/Vedio1.git'
             }
         }
 
